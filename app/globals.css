@@ -1,0 +1,88 @@
+/*! tailwindcss */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom properties for the design system */
+:root {
+  --background: #F7F8FC;
+  --foreground: #0B1020;
+  --card: #FFFFFF;
+  --card-foreground: #0B1020;
+  --popover: #FFFFFF;
+  --popover-foreground: #0B1020;
+  --primary: #7B3FE4;
+  --primary-foreground: #FFFFFF;
+  --secondary: #A78BFA;
+  --secondary-foreground: #0B1020;
+  --muted: #71717A;
+  --muted-foreground: #9CA3AF;
+  --accent: #7B3FE4;
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  --border: #E5E5E8;
+  --input: #F3F4F6;
+  --ring: #7B3FE4;
+}
+
+.dark {
+  --background: #0B1020;
+  --foreground: #F7F8FC;
+  --card: #131722;
+  --card-foreground: #F7F8FC;
+  --popover: #131722;
+  --popover-foreground: #F7F8FC;
+  --primary: #7B3FE4;
+  --primary-foreground: #0B1020;
+  --secondary: #A78BFA;
+  --secondary-foreground: #0B1020;
+  --muted: #4A5568;
+  --muted-foreground: #A0AEC0;
+  --accent: #7B3FE4;
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  --border: #303441;
+  --input: #262C36;
+  --ring: #7B3FE4;
+}
+
+/* Animation preferences */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus styles */
+.focus-visible:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--secondary);
+}
+
+/* Reduced motion utility */
+@media (prefers-reduced-motion: reduce) {
+  .animate-none {
+    animation: none !important;
+    transition: none !important;
+  }
+}
